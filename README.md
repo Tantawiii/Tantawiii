@@ -1,4 +1,4 @@
-<h1 align="center">Omar Tantawy</h1>
+<h1 align="center">Omar Masoud</h1>
 
 <p align="center">
   <b>Game Developer | Gameplay Programmer</b>
